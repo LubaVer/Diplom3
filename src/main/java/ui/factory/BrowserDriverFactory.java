@@ -3,6 +3,7 @@ package ui.factory;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+
 import java.util.Arrays;
 import java.util.Collection;
 
@@ -28,7 +29,6 @@ public class BrowserDriverFactory {
                     options.addArguments("--no-sandbox");
                     options.addArguments("--disable-dev-shm-usage");
                     options.addArguments("--disable-extensions");
-
 
                     options.addArguments("--start-maximized");
                     options.setPageLoadStrategy(org.openqa.selenium.PageLoadStrategy.NORMAL);
@@ -59,9 +59,9 @@ public class BrowserDriverFactory {
     }
 
     public static Collection<Object[]> getBrowsersList() {
-        return Arrays.asList(new Object[][] {
-                { "chrome" },
-                { "yandex" }
+        return Arrays.asList(new Object[][]{
+                {"chrome"},
+                {"yandex"}
         });
     }
 }
